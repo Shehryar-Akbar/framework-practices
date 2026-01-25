@@ -1,0 +1,18 @@
+Task 1: The Library System (Aggregation)
+Goal: Create a Book class and a Library class. Since books can exist before a library is built (and after it closes), use Aggregation.
+
+Create Book with title and author.
+
+Create Library that accepts a list of books.
+
+Add a method to the library to list all titles.
+==============================================================
+# Task 2: The Computer System (Composition)
+# Goal: Create a Computer class that "owns" a CPU and a RAM. Use Composition.
+
+# Create CPU with cores.
+
+# Create RAM with size.
+# The Computer class should initialize both CPU and RAM inside its own __init__.
+
+# Add a specs() method to print everything.
