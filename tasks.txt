@@ -16,3 +16,18 @@ Add a method to the library to list all titles.
 # The Computer class should initialize both CPU and RAM inside its own __init__.
 
 # Add a specs() method to print everything.
+
+==============================================================
+Task 3: The "Smart Home" Challenge (Mixed Concepts)
+Goal: Build a system that uses both relationship types.
+
+Aggregation: Create a Device class (like a Smart Light). Create a User class. A User can "own" multiple Devices. If the user leaves the system, the devices still exist.
+
+Composition: Create a SmartPlug class. Every SmartPlug must have its own internal CircuitBoard. If the plug is destroyed, the circuit board is gone.
+
+The Task: * Define Device, User, SmartPlug, and CircuitBoard.
+
+Show that a User can be deleted without losing their Device objects.
+
+Show that a SmartPlug handles its own CircuitBoard creation.
+==============================================================
